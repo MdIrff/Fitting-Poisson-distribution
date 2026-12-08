@@ -176,4 +176,4 @@ else:
 
 ## 7. RESULT
 
-Thus, the Poisson distribution is fitted for the objects arriving from the feeder per minute, and the given data is tested using the Chi-square test at 1% level of significance.
+Thus, the Poisson distribution is fitted for the objects arriving from the feeder per minute, and the given data is tested using the Chi-square test at 1% level of significance..
